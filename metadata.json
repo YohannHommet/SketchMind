@@ -1,0 +1,6 @@
+{
+  "name": "SketchMind",
+  "description": "A real-time collaborative whiteboard enhanced with client-side ML shape recognition, natural language drawing commands, and Google Drive integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
